@@ -1,0 +1,28 @@
+.sapatos, .calcados {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.camiseta {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.calcas {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.titulo {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+}
